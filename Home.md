@@ -1,12 +1,83 @@
-# ibis
+# ibis overview
+## ibis elements
 
-## view element
+### _view_ element
     <view></view>
 
-## data element
+### _data_ element
     <data></data>
 
-## _attr_ and _attrset_ elements
+### _attr_ and _attrset_ elements
     <attr></attr>
     <attrset></attrset>
+    
+    <attr for="foo" as="bar" name="class" value="pink" trigger|toggle|radio>...</attr>
+
+### _save_ element
+    <save></save>
+
+### _prev_ element
+    <prev></prev>
+
+### _next_ element
+    <next></next>
+
+## ibis attributes
+
+### _bind_ attribute
+    bind="..."
+
+### _view_ attribute
+    view="..."
+
+### _call_ attribute
+    call="..."
+
+### test attribute
+    test="..."
+
+### _true_ attribute
+    true="..."
+
+### _false_ attribute
+    false="..."
+
+### _case_ attribute
+    case="..."
+
+### _key_ attribute
+    key="..."
+
+### _as_ attribute
+    as="..."
+
+### _for_ attribute
+    for="..."
+
+### _id_ attribute
+    id="..."
+
+### _ns_ attribute
+    ns="..."
+
+### _name_ attribute
+    name="..."
+
+### _value_ attribute
+    value="..."
+
+### _type_ attribute
+    type="json|html|page|hist|radio|toggle|trigger"
+
+### _src_ attribute
+    src="..."
+
+### _page_ attribute
+    page="all|none|N"
+
+### _wrap_ attribute
+    wrap="inner|outer"
+
+### _data-*_ attribute
+    data-foo="..."
 
