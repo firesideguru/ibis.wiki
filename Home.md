@@ -94,3 +94,13 @@
 ### _registerViewHtml_ method
     document.registerViewHtml(name, html)
 
+### _registerCallHandler_ method
+    document.registerCallHandler(eventType, name, handler [, debounce])
+Where `eventType` is one of any DOM events (click, etc), `name` is any valid key-string, `handler` is a custom function which accepts a DOM node where the event took place, and `debounce` is an integer delay value between
+when the event will be fired (0 is none).
+
+### _removeCallHandler_ method
+    document.removeCallHandler(eventType, name)
+
+
+
