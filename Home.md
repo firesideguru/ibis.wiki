@@ -43,16 +43,17 @@
     false="..."
 
 ### _case_ attribute
-    case="..."
+    case="true|false"
 
 ### _key_ attribute
-    key="..."
+    key="{{...}}"
 
 ### _as_ attribute
     as="..."
 
 ### _for_ attribute
-    for="..."
+    for="foo"
+    for="foo bar baz"
 
 ### _id_ attribute
     id="..."
