@@ -82,3 +82,6 @@
 ### _data-*_ attribute
     data-foo="..."
 
+### _map_ attribute
+    map="..."
+
