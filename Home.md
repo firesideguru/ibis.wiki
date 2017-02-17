@@ -1,4 +1,5 @@
 # ibis overview
+
 ## ibis elements
 
 ### _view_ element
@@ -84,4 +85,12 @@
 
 ### _map_ attribute
     map="..."
+
+## ibis methods
+
+### _registerBindData_ method
+    document.registerBindData(name, data)
+
+### _registerViewHtml_ method
+    document.registerViewHtml(name, html)
 
