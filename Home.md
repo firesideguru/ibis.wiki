@@ -101,9 +101,13 @@ Where `eventType` is one of any DOM events (click, etc), `name` is any valid key
 ### _removeCallHandler_ method
     document.removeCallHandler(eventType, name)
 
-### _registerBindData_ method
-    document.registerBindData(name, data)
+### _registerDataParser_ method
+    document.registerDataParser(name, parser)
 
-### _registerViewHtml_ method
-    document.registerViewHtml(name, html)
+### _registerHtmlParser_ method
+    document.registerHtmlParser(name, parser)
 
+    function parser(source, callback) {
+      // do parse or error
+      callback(error, html);
+    }
