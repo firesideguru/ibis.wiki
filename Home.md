@@ -101,5 +101,9 @@ Where `eventType` is one of any DOM events (click, etc), `name` is any valid key
 ### _removeCallHandler_ method
     document.removeCallHandler(eventType, name)
 
+### _registerBindData_ method
+    document.registerBindData(name, data)
 
+### _registerViewHtml_ method
+    document.registerViewHtml(name, html)
 
